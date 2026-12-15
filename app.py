@@ -1,8 +1,5 @@
 def assign_technician(request: dict, technician: dict) -> tuple[bool, str]:
-    """
-    Призначає майстра на нову заявку, якщо майстер активний
-    і його формат обслуговування відповідає формату заявки.
-    """
+
     if request.get("status") != "new" or request.get("technician_id") is not None:
         return False, "Заявка не є новою або вже має призначеного майстра."
 
